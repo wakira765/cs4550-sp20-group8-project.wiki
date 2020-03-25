@@ -8,9 +8,9 @@ We use two different APIs to support our services.
 ### Rxclass API
 * The Rxclass API is developed by the United States' National Institute of Health
 * The Rxclass API is used for translating the brand name of a drug into its concept (active ingredient) name in order to get the most relevant information to the user
-* * It is also necessary to use the concept name because brand names can vary between countries and in order to use the NHS API properly we need everything to be in terms of the concept names
+  * It is also necessary to use the concept name because brand names can vary between countries and in order to use the NHS API properly we need everything to be in terms of the concept names
 * This API is also used for mapping diseases to drugs that treat it
-* * This way, a user can search the name of a disease to get possible drug treatments
+  * This way, a user can search the name of a disease to get possible drug treatments
 
 
 ## Example Queries
