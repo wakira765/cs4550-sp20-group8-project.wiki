@@ -14,5 +14,11 @@ We use two different APIs to support our services.
 
 
 ## Example Queries
+* https://api.nhs.uk/medicines/melatonin
+  * Returns a Json object with information relevant to melatonin
+* https://rxnav.nlm.nih.gov/REST/rxclass/class/byDrugName.json?drugName=advil&relaSource=MEDRT&relas=has_ingredient&ttys=IN
+  * Returns a Json object with the concept name/active ingredient of the drug Advil
+* https://rxnav.nlm.nih.gov/REST/rxclass/classMembers.json?classId=D000152&relaSource=MEDRT&rela=may_treat&trans=0&ttys=IN
+  * Returns a Json object with a list of drugs that treat the disease with ID D000152 (acne)
 
 ## Heroku Link
