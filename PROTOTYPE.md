@@ -22,3 +22,4 @@ We use two different APIs to support our services.
   * Returns a Json object with a list of drugs that treat the disease with ID D000152 (acne)
 
 ## Heroku Link
+https://wbdv-project-g8.herokuapp.com/
